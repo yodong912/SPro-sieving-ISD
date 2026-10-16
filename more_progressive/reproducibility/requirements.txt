@@ -1,0 +1,5 @@
+# Tested with Python 3.10.12. No Jupyter installation is needed.
+numpy==1.26.4
+scipy==1.13.0
+matplotlib==3.5.1
+progressbar2==4.2.0

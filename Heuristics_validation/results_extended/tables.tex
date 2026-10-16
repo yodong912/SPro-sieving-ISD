@@ -1,0 +1,61 @@
+% Results from the six fixed-guess parameter choices reported in the paper.
+% In Table 1, each experiment is averaged over 10 random matrices and
+% 100 executions per matrix. In Table 2, each experiment is averaged over
+% 10 random matrices and 1000 executions per matrix.
+
+\begin{table}[htbp]
+\centering
+\caption{Validation of the occupancy estimate for the final fixed-guess
+pairing.}
+\label{tab:fixed_guess_occupancy}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}ccc cc cc cc@{}}
+\toprule
+& & &
+\multicolumn{2}{c}{Generated vectors} &
+\multicolumn{2}{c}{Distinct vectors} &
+\multicolumn{2}{c}{Collisions} \\
+\cmidrule(lr){4-5}
+\cmidrule(lr){6-7}
+\cmidrule(lr){8-9}
+$n'$ & $g$ & $N_{s_0}$
+& Observed & Theory
+& Observed & Theory
+& Observed & Theory \\
+\midrule
+28 & 1 & 28 & 57.20 & 57.08 & 49.83 & 49.41 & 7.37 & 7.68 \\
+28 & 2 & 14 & 14.80 & 14.27 & 13.20 & 10.89 & 1.61 & 3.38 \\
+28 & 3 &  7 &  3.06 &  3.57 &  2.93 &  3.03 & 0.13 & 0.54 \\
+32 & 1 & 34 & 71.94 & 71.52 & 64.70 & 64.20 & 7.24 & 7.32 \\
+32 & 2 & 18 & 20.48 & 20.04 & 18.20 & 15.93 & 2.28 & 4.11 \\
+32 & 4 &  9 &  5.08 &  5.01 &  4.91 &  4.11 & 0.18 & 0.91 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Comparison of the experimental and predicted probabilities that
+a fixed target vector appears in the final output list. We condition on
+the target vector having a representation satisfying the fixed guess and
+on the output list reaching size $N_l$.}
+\label{tab:fixed_target_inclusion}
+\small
+\begin{tabular}{@{}ccccccc@{}}
+\toprule
+& & & &
+\multicolumn{3}{c}{Probability that the target appears in the output list} \\
+\cmidrule(lr){5-7}
+$n'$ & $g$ & $N_{s_0}$ & $N_l$
+& Observed (\%) & Theory (\%) & Observed/Theory \\
+\midrule
+28 & 1 & 28 & 24 & 14.19 & 12.65 & 1.12 \\
+28 & 2 & 14 &  5 & 21.81 & 21.09 & 1.03 \\
+28 & 3 &  7 &  1 & 12.25 & 12.65 & 0.97 \\
+32 & 1 & 34 & 32 &  9.96 &  9.97 & 1.00 \\
+32 & 2 & 18 &  7 & 22.61 & 17.45 & 1.30 \\
+32 & 4 &  9 &  2 & 20.48 & 19.94 & 1.03 \\
+\bottomrule
+\end{tabular}
+\end{table}
